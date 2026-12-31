@@ -1,9 +1,0 @@
-<div class="software-grid">
-{% assign sims = site.projects | where: "personal", true | sort: "date" | reverse %}
-{% for project in sims %}
-  <article>
-    <a href="{{ project.url }}"><img src="{{ project.image }}" loading="lazy" width="1440" height="900" alt="{{ project.image_alt }}"><h3>{{ project.title }} <span aria-hidden="true">↗</span></h3></a>
-    <p>{{ project.excerpt }}</p>
-  </article>
-{% endfor %}
-</div>

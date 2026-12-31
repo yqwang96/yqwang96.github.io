@@ -42,10 +42,6 @@ redirect_from:
 {% endfor %}
 </div>
 
-## Personal software
-
-{% include personal-software.html %}
-
 ## Open source
 
 {% include open-source.html %}
