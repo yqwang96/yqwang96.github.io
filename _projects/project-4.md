@@ -3,14 +3,29 @@ title: "Data Science and Operations Research Agents"
 collection: projects
 type: "Agentic AI and Post-training"
 permalink: /projects/project-4
-role: "Developer and Researcher"
+role: "Developer and researcher"
 date: 2025-06-01
-excerpt: "Tool-using AI agents that connect data analysis, enterprise knowledge work, optimization solvers, artifacts, and verifier-driven post-training into reliable decision workflows."
+featured: 5
+short_title: "Data Science & Optimization Agents"
+excerpt: "I developed a platform for data analysis and code execution. I also built research tools that train language models to formulate optimization problems and check solver results."
 ---
 
 Tool-using AI agents for data analysis, enterprise knowledge work, mathematical optimization, artifact generation, and verifier-driven post-training.
 
 ---
+
+## Two open-source tools
+
+I use the two projects to check different parts of an optimization task.
+
+- [OpenOR-Synth](https://github.com/yqwang96/openor-synth) starts with a mathematical model. It generates linear and mixed-integer programming examples, checks solutions with HiGHS and CBC, and tracks which examples share a common source.
+- [OR-Agent-R1](https://github.com/yqwang96/OR-Agent-R1) starts with a question in words. The agent writes a model, calls a solver and can revise its formulation after inspecting the result. [Training notes](/posts/2026/07/blog-post-24/)
+
+I also develop tools for maintaining optimization models in [production scheduling](/projects/production-scheduling/).
+
+## Enterprise deployment
+
+I integrated query tools, knowledge retrieval and reporting in a [deployed enterprise assistant](/projects/enterprise-analytics/).
 
 ## Project brief
 

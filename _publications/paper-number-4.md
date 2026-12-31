@@ -1,5 +1,5 @@
 ---
-title: "Promoting collaborative dispatching in the ride-sourcing market with a third-party integrator. "
+title: "Promoting collaborative dispatching in the ride-sourcing market with a third-party integrator"
 collection: publications
 permalink: /publication/paper-number-4
 excerpt: 'This research proposes a two-stage dispatching framework using a partially observable Markov decision process and a novel MGHMHA-DDPG algorithm to address dispatching inefficiencies in the integrated ride-sourcing market, resulting in enhanced market revenues and order response rates, thus improving overall market efficiency.'

@@ -3,14 +3,23 @@ title: "Intelligent District Heating Control and Heating Agent"
 collection: projects
 type: "Industrial Control, Agentic AI, and Optimization"
 permalink: /projects/project-5
-role: "Data Scientist and Developer"
+role: "Data scientist and developer"
 date: 2025-09-01
-excerpt: "An end-to-end district-heating intelligence system combining OPC data collection, LightGBM temperature/frequency models, safe control execution, and a tool-using heating agent across 130+ stations."
+featured: 2
+short_title: "District Heating & AI Assistant"
+excerpt: "I built forecasting and control services for a network covering 130+ stations and 8,000+ data points. I developed the heating assistant for operational queries, anomaly diagnosis and scheduled monitoring."
 ---
 
 An industrial decision-support system that helps district-heating operators forecast demand, optimize equipment settings, and balance energy efficiency with operating safety.
 
 ---
+
+## My contributions in 2026
+
+- Developed control functions for the secondary heating network, including indoor temperature feedback, valve balancing and coordinated pump and valve adjustments.
+- Worked on model predictive control for selected heating loops and on operating rules for heating interruptions and restarts.
+- Built tools for checking equipment readings after a command and tracking subsequent room temperatures.
+- Extended the heating assistant with scheduled inspections, anomaly diagnosis and follow-up tasks.
 
 ## Project brief
 
@@ -94,9 +103,9 @@ After control execution, the instruction and observed response are recorded as t
 - **Safety-aware control support:** keeps recommendations within defined equipment and network constraints, with operator review before execution.
 - **Operational monitoring:** brings station-level data, forecasts, and recommended actions into a common view for dispatch and follow-up analysis.
 
-## Impact
+## Deployment scope
 
-The solution covers **130+ heat-exchange stations** and more than **8,000 industrial data points**. In deployment-oriented evaluation, it delivered at least **10% electricity savings** while supporting stable, safety-conscious operations.
+The platform covers **130+ heat-exchange stations** and **8,000+ industrial data points**. These figures describe the monitoring network. To evaluate an individual policy, I compare the authorized loops and periods in which it actually ran, accounting for weather and indoor comfort.
 
 ## Model and deployment evidence
 

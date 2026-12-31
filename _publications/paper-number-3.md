@@ -1,5 +1,5 @@
 ---
-title: "Reinforcement learning-based order-dispatching optimization in ride-sourcing service"
+title: "Reinforcement learning-based order-dispatching optimization in the ride-sourcing service"
 collection: publications
 permalink: /publication/paper-number-3
 excerpt: 'This research addresses the heterogeneity of passenger cancellation behavior and drivers work patterns in ride-sourcing dispatching problems by utilizing a discrete choice model and Gaussian mixture model, proposing a cooperative deep deterministic policy gradient (DDPG) algorithm for improved dispatching, and implementing a price incentive strategy for enhancing passenger loyalty, resulting in a 2% to 6% improvement in order response rate, a 3% to 9% increase in platform revenue, and a better passenger experience.'

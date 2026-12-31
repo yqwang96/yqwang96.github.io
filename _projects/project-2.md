@@ -3,9 +3,11 @@ title: "Ride-sourcing Gym"
 collection: projects
 type: "Simulation and Training Reinforcement Learning Environment"
 permalink: /projects/project-2
-role: "Developer"
+role: "Developer and researcher"
 date: 2022-11-30
-excerpt: "A configurable ride-sourcing simulator for evaluating reinforcement-learning policies across dispatching, matching, repositioning, and spatiotemporal pricing."
+featured: 6
+short_title: "Ride-sourcing Gym"
+excerpt: "I built a simulator for my doctoral research on ride-sourcing. It supports reinforcement learning experiments in order matching, driver dispatch, vehicle repositioning and pricing."
 ---
 
 A simulation and training environment for reinforcement-learning methods in ride-sourcing dispatching, matching, repositioning, and spatiotemporal pricing.

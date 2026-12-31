@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Yinquan Wang | Decision Intelligence"
 title_separator          : "-"
 name                     : &name "Yinquan Wang"
-description              : &description "Reinforcement learning, operations research, and agentic AI for real-world decision systems."
+description              : &description "Yinquan Wang, data scientist at China Unicom. Industrial software, district heating, operations research, AI agents and transportation."
 url                      : https://yqwang96.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "yqwang96/yqwang96.github.io"
@@ -109,7 +109,7 @@ author:
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         :
-  orcid            : "http://orcid.org/0000-0001-8845-9665"
+  orcid            : "https://orcid.org/0000-0001-8845-9665"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username

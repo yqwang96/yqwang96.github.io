@@ -3,7 +3,7 @@ layout: default
 ---
 <article class="content-frame reading-frame" itemscope itemtype="http://schema.org/CreativeWork">
   <header class="page-heading">
-    <p class="page-heading__eyebrow">{% if page.collection %}{{ page.collection }}{% else %}writing{% endif %}</p>
+    <p class="page-heading__eyebrow">{% if page.collection == "cnposts" %}中文随笔{% elsif page.collection == "posts" or page.collection == nil %}Writing{% else %}{{ page.collection }}{% endif %}</p>
     <h1 itemprop="headline">{{ page.title }}</h1>
     {% if page.date %}<p class="reading-meta">{{ page.date | date: "%B %Y" }}{% if page.venue %} · {{ page.venue }}{% endif %}</p>{% endif %}
   </header>
