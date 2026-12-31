@@ -2,7 +2,7 @@
 permalink: /
 layout: archive
 title: "Yinquan Wang / 王印权"
-excerpt: "Yinquan Wang, data scientist at China Unicom in Beijing. Projects in industrial forecasting, heating control, LLM inference, production scheduling and transportation."
+excerpt: "Yinquan Wang, data scientist at China Unicom in Beijing. I build forecasting and decision tools for heating, manufacturing, mining and transport."
 author_profile: true
 classes: wide
 redirect_from:
@@ -14,8 +14,8 @@ redirect_from:
   <div class="hero-copy">
     <p class="home-eyebrow">DATA SCIENTIST · BEIJING, CHINA</p>
     <h1>Yinquan Wang <span lang="zh-CN">王印权</span></h1>
-    <p class="home-lead">I’m a data scientist at China Unicom’s Beijing Artificial Intelligence Technology Center. I lead the team developing an industrial time series platform. My work also covers district heating control, production scheduling and large language model inference on Ascend hardware.</p>
-    <p class="home-bio">I earned my Ph.D. in System Science at Beijing Jiaotong University in 2024. I study vehicle dispatch in ride-sourcing markets and how AI agents handle industrial operations.</p>
+    <p class="home-lead">I’m a data scientist at China Unicom’s Beijing Artificial Intelligence Technology Center. I lead a team building an industrial forecasting platform. I also develop software that helps heating operators adjust pumps, factory planners schedule production and mine staff investigate gas alerts.</p>
+    <p class="home-bio">I earned my Ph.D. in System Science at Beijing Jiaotong University in 2024. My research on ride-hailing examined how dispatch decisions affect passengers, drivers and platform revenue.</p>
     <div class="contact-list">
       <a href="mailto:{{ site.author.email }}">Email</a>
       <a href="https://github.com/{{ site.author.github }}">GitHub</a>
@@ -40,7 +40,7 @@ redirect_from:
   <article class="work-card">
     <p class="work-tag">{{ project.role | escape }}</p>
     <h3><a href="{{ project.url }}">{{ project.short_title | default: project.title | escape }} <span aria-hidden="true">↗</span></a></h3>
-    <p>{{ project.excerpt | markdownify | strip_html | strip_newlines }}</p>
+    {{ project.excerpt | markdownify }}
   </article>
 {% endfor %}
 </div>

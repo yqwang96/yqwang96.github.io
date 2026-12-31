@@ -15,7 +15,7 @@ classes: wide
     <article class="project-entry">
       <div class="project-entry__meta"><span>{{ project.role | escape }}</span></div>
       <h3><a href="{{ project.url }}">{{ project.title | escape }}</a></h3>
-      <p>{{ project.excerpt | markdownify | strip_html | strip_newlines }}</p>
+      {{ project.excerpt | markdownify }}
       <a class="project-entry__link" href="{{ project.url }}">View project <span aria-hidden="true">→</span></a>
     </article>
   {% endfor %}

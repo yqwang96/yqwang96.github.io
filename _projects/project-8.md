@@ -1,21 +1,17 @@
 ---
-title: "Physics-guided Solar Radiation Downscaling"
+title: "Mapping Hourly Solar Radiation"
 collection: projects
-type: "Scientific Machine Learning and Weather"
+type: "Solar radiation modelling"
 permalink: /projects/project-8
-role: "Data Scientist and Researcher"
+role: "Researcher"
 date: 2026-10-06
-excerpt: "Ongoing research combining physical knowledge and deep learning to reconstruct finer-scale hourly solar radiation fields from coarse weather data."
+excerpt: "I reconstructed hourly solar radiation on a grid **four times finer in each direction** and measured how well the model captured differences between nearby locations."
 ---
 
-## Research overview
+I developed a model that maps hourly surface solar radiation from a **0.25° grid to a 0.0625° grid**. Each original cell becomes 16 smaller cells. The aim is to tell whether neighbouring locations receive different amounts of sunlight, an important distinction in solar resource assessment.
 
-Solar radiation varies with cloud cover, the position of the sun, and local geography. Coarse weather grids provide useful regional information, while applications such as solar-energy assessment need a more detailed view of its spatial variation.
+## What improved at the finer scale
 
-This ongoing research explores how physical knowledge and deep learning can work together to reconstruct finer-scale hourly radiation fields. The approach uses a clear-sky background as a reference, learns local spatial variation, and examines how calibration responds to changing solar and cloud conditions.
+I separated errors in the average radiation over an area from errors in the differences between locations within it. The model reduced the mean squared error in those local differences by **4.17%** compared with a similar-sized baseline. That improvement held in all 12 months of the 2024 validation data.
 
-## What I am investigating
-
-The central question is whether these physical cues help a model represent both radiation values and spatial patterns. I study their contribution through controlled comparisons, paying attention to cases where a lower numerical error does not bring a better spatial reconstruction.
-
-The work currently evaluates agreement with a higher-resolution reference weather product. Independent ground observations would be needed to establish accuracy against measured surface radiation. Experiments and manuscript preparation are ongoing.
+The comparison used the CLDAS reference weather product. Assessing accuracy at individual solar sites would require independent measurements on the ground.

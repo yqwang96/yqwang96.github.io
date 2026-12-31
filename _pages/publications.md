@@ -6,12 +6,13 @@ permalink: /publications/
 author_profile: true
 ---
 
-## Current research
+## Research interests
 
-- **Industrial control.** I work on predictive control and imitation learning for district heating, including room temperature forecasting and the reconstruction of past operating decisions. [District heating project](/projects/project-5)
-- **Industrial agent evaluation.** I built an offline benchmark from 52 historical windows of district heating data to study incident detection, follow-up checks, recovery and shift handovers. [Industrial Agent Benchmark](/projects/industrial-agent-benchmark/)
-- **Operations research and AI agents.** I develop solver-based training environments and methods for evaluating successive revisions to scheduling models. [Optimization agents](/projects/project-4) · [Production scheduling](/projects/production-scheduling/)
-- **Scientific machine learning.** I study physics-guided downscaling of hourly solar radiation fields. [Solar radiation project](/projects/project-8)
+- **Ride-hailing.** I built a simulator to study how matching and dispatch affect cancellations and vehicle availability. In simulations using Beijing data, our policy improved order response rates by 2% to 6%. [Dispatch research](/projects/project-2)
+- **Industrial control.** I model heat demand and study how operators adjust water temperatures and pump speeds to keep homes warm. [District heating](/projects/project-5)
+- **Industrial AI assistants.** I found that losing the shift handover record halved the number of recoveries a tracking system recognized in historical replay. [Incident tracking study](/projects/industrial-agent-benchmark/)
+- **Optimization.** I built tools that let a language model turn a planning question into a mathematical model and use solver feedback to correct it. [Optimization agents](/projects/project-4) · [Production scheduling](/projects/production-scheduling/)
+- **Solar radiation.** I developed a way to distinguish improvements in regional averages from improvements in the differences between nearby sites. [Solar radiation maps](/projects/project-8)
 
 ## Journal articles
 

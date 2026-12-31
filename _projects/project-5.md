@@ -3,16 +3,16 @@ title: "District Heating Control and AI Assistant"
 collection: projects
 type: "Industrial control and forecasting"
 permalink: /projects/project-5
-role: "Data scientist and developer"
+role: "Core developer"
 date: 2025-09-01
 featured: 2
 short_title: "District Heating & AI Assistant"
-excerpt: "In phase one, the utility reported 7% lower heat use, over 10% lower electricity use and 5% fewer resident complaints. I developed models for water temperature and pump speed."
+excerpt: "I built controls for supply temperature and pump speed. The utility reported **7% less heat use, over 10% less electricity use and 5% fewer resident complaints** in phase one."
 ---
 
 After the first rollout, the district heating utility reported using **7% less heat** and **over 10% less electricity**. It also received **5% fewer complaints from residents**.
 
-I developed models to help operators match heat supply to demand and adjust circulation pump speeds. The platform monitors 130+ heat-exchange stations and 8,000+ data points. I used weather forecasts, indoor temperatures and records from similar operating conditions to predict supply water temperatures and pump speeds for individual heating loops.
+I developed supply temperature and pump controls for a platform monitoring 130+ heat-exchange stations and 8,000+ data points. I combined weather forecasts, indoor readings and past operating conditions to match heat supply to demand on individual loops.
 
 ## Station and building controls
 
@@ -33,10 +33,12 @@ I deployed model predictive control on selected loops to adjust water temperatur
 
 ## Heating assistant
 
-I built an assistant that lets operators query station readings, investigate anomalies and schedule follow-up inspections. I connected it to historical measurements, operating procedures and control services. The control service checks equipment status and adjustment limits, and routes high-risk requests for operator approval.
+I built an assistant that helps operators trace complaints about cold rooms to station and building conditions. It brings together service requests, indoor temperatures and equipment readings from the same period. Operators can investigate a fault and schedule a follow-up check to see whether service has recovered.
 
 ## Heat load forecasting in Beijing
 
-In a separate project for two boiler plants, I developed 24-hour and 48-hour heat load forecasts from operating records and weather data. I evaluated the 48-hour forecasts on 30 days of held-out data, updating them every hour. Each plant had 673 forecast runs. I compared hourly updates with a fixed daily forecast to measure how much the latest readings improved short-term predictions.
+I developed hourly forecasts for two Beijing boiler plants. The forecasts show expected heat output over the next 48 hours, helping planners distinguish near-term adjustments from preparation for the following day.
+
+In a 30-day historical evaluation, the two plants’ weighted absolute percentage errors were **13.20% and 6.27%**. Based on the results, I recommended using the first 24 hours for dispatch and updating the second day’s plan as new readings come in.
 
 [Industrial agent benchmark](/projects/industrial-agent-benchmark/) · [Industrial time series platform](/projects/industrial-time-series/)

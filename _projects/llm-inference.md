@@ -1,24 +1,23 @@
 ---
-title: "LLM Inference Optimization"
+title: "Language Model Deployment and Inference"
 collection: projects
 type: "Machine learning systems"
 permalink: /projects/llm-inference/
-role: "Inference engineering"
+role: "Inference engineer"
 date: 2026-12-26
-featured: 3
-excerpt: "I deployed and benchmarked Qwen and DeepSeek on Ascend hardware. In seven rounds of DeepSeek tests, I measured how tuning for a single request affected throughput under load."
+featured: 7
+short_title: "Language Model Deployment"
+excerpt: "I deployed Qwen and DeepSeek for **data queries, document analysis and coding**. A shared interface lets teams change models without rewriting their applications."
 ---
 
-I set up inference services for Qwen and DeepSeek on Ascend accelerators. I worked on model loading, memory use and request routing, then tested code generation, Chinese question answering and tool calls with different context lengths.
+I deployed Qwen and DeepSeek services on NVIDIA and Ascend hardware for enterprise data queries, document analysis and coding. I built a shared interface that allows application teams to change models without rewriting the parts of their software that use them.
 
-## Serving and performance
+## Answering business questions
 
-I compared vLLM on NVIDIA A100 GPUs with vLLM-Ascend for Qwen. For DeepSeek, I ran seven rounds of tuning. I tested speculative decoding, adjusted how requests were split between model instances and checked how prefix caching affected repeated prompts. I measured time to first token, decoding speed and total response time separately.
+I connected the model service to an enterprise data assistant. Employees can ask a question in Chinese, retrieve figures from business databases and read an explanation of the results. I linked the assistant to the company’s metric definitions so it can identify the right tables, fields and reporting period.
 
-## What the benchmarks showed
+## Sharing computing capacity
 
-In the final comparison, I ran the same coding prompts against the original service and the candidate configuration. With one request at a time, mean decoding speed rose from **155.64 to 195.96 tokens per second**. Average completion time fell from 2.09 to 1.70 seconds.
+I worked on routing requests across model instances and reusing document context during follow-up questions. For the shared service, I chose settings based on how many users it could serve at once and how long people waited for an answer.
 
-With eight clients submitting coding requests continuously, total throughput fell by **1.9%**. One response also failed a task requirement. I restored the original service and verified that it was responding to requests.
-
-[Qwen serving benchmarks on A100 and Ascend](/posts/2026/07/blog-post-23/)
+[Enterprise reporting and network planning](/projects/enterprise-analytics/) · [Qwen performance study](/posts/2026/07/blog-post-23/)

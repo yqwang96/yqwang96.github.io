@@ -5,17 +5,13 @@ type: "Industrial AI"
 permalink: /projects/digital-engineer/
 role: "Prototype designer and developer"
 date: 2026-12-30
-excerpt: "I designed and built three desktop tools for process modelling, mathematical optimization and simulation. Engineers can pass fitted models and production schedules between them."
+excerpt: "I built an offline prototype that lets engineers fit a process model, use it to schedule production and replay the plan under different operating conditions."
 ---
 
-Digital Engineer is an industrial software prototype I designed and implemented. I packaged it as three independently installable desktop tools. Each supports a separate engineering task and can exchange files with the other two.
+I designed and built an **offline prototype** for engineers who need to study a production plan before making changes on a plant floor. It connects three tasks that often sit in separate tools.
 
-## Tools I developed
+## From a process model to a production plan
 
-- **Process modelling.** Fits a model to historical observations and exports a model card, assumptions, units and evaluation results on held-out data.
-- **Optimization.** Uses process models and operating constraints to generate schedules, compare objectives and report feasibility.
-- **Simulation.** Replays operating plans under changes in demand and equipment availability, recording trajectories and constraint violations.
+I built a modelling tool that fits a process model to historical readings and exports it with its units and assumptions. The scheduling tool uses that model and operating limits to propose a plan. The simulation tool then shows how a shift in demand or a loss of equipment affects output and which limits the plan would violate.
 
-## Deliverables
-
-I built separate installation packages, trial workspaces and exportable reports. I tested the tools individually and checked the exchange of models and schedules using synthetic data. The prototype runs offline and has no live equipment connection.
+I packaged each tool separately so engineers can use any one of them or pass a model and schedule between all three. The trial packages use synthetic cases and have no live plant connection.

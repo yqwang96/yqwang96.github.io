@@ -5,21 +5,15 @@ type: "Industrial AI research"
 permalink: /projects/industrial-agent-benchmark/
 role: "Researcher and developer"
 date: 2026-12-22
-excerpt: "I built an offline benchmark for heating operations. It tests whether an agent can detect a service interruption, arrange follow-up checks, hand over open work and confirm recovery."
+excerpt: "I built a tool to replay heating outages across shift changes. In a historical replay, removing handover notes **halved the number of recoveries recognized** by the tracking system."
 ---
 
-I built a replay and scoring system to study how an AI assistant handles incidents over a full shift. I used historical district heating records to reconstruct 26 interruptions followed by recovery and paired them with 26 periods of normal operation.
+I built a replay tool for a practical question in heating operations. When a shift ends during an outage, can the next shift’s assistant pick up the incident and confirm that service has returned?
 
-## What I built
+## What the handover changed
 
-- **Hourly replay.** I replayed sensor readings in order so the agent only saw data available at each decision.
-- **Incident tracking.** I recorded when the agent flagged an interruption, requested another check, transferred an open incident to the next shift and confirmed recovery.
-- **Evaluation.** I scored missed events, false alarms, detection delays and follow-up decisions separately. I also built a review page to inspect each decision alongside the readings.
+I reconstructed **26 outages** from operating records. The tracking system recognized **24 recoveries with the handover record and 12 without it**. It detected the same number of outages in both cases. Counting detections alone would have missed the loss of follow-up.
 
-## Offline evaluation
+I built a review screen that places sensor readings next to each alert, follow-up and handover. It lets a reviewer trace where the assistant lost track of a case. The results come from historical replay.
 
-I ran five rule-based baselines on all **52 historical windows**. When I removed the shift handover record from one tracking system, it still detected 24 of 26 interruptions, but the number of recoveries it recognized fell from 24 to 12.
-
-I also tested two prompting strategies with Qwen on a six-window subset. These were development runs on historical data. The benchmark runs offline and sends no commands to equipment.
-
-[District heating control and the operating assistant](/projects/project-5)
+[District heating controls and AI assistant](/projects/project-5)

@@ -1,24 +1,23 @@
 ---
-title: "Production Scheduling"
+title: "Production Scheduling for Excavator Manufacturing"
 collection: projects
 type: "Manufacturing"
 permalink: /projects/production-scheduling/
 role: "Optimization developer"
 date: 2026-12-19
-featured: 4
-excerpt: "I developed production scheduling systems for manufacturing plants. On a benchmark of 3,000 synthetic orders, I cut runtime by 61.7% while preserving the optimal objective value."
+featured: 6
+short_title: "Manufacturing Scheduling"
+excerpt: "I built scheduling models for **three classes of excavators**. Planners can compare daily production plans by how many orders they fill and how efficiently they use steel."
 ---
 
-I worked on scheduling systems deployed across multiple manufacturing plants. I translated production rules into constraints for order selection, material availability, machine capacity and operation sequences. I also adapted the models to each plant’s production process.
+I developed scheduling models for **large, small and compact excavators**. My part of the project was to turn factory rules into feasible daily plans and help planners compare alternatives.
 
-## Reducing scheduling time
+## Balancing deliveries and material use
 
-I reworked the CP-SAT model so it considered only feasible production dates for each order. I moved calculations that depend solely on order and calendar data out of the solver. This reduced the number of constraints from 24,030 to 6,030 in a 30-day benchmark with 3,000 synthetic orders.
+I worked with plant teams to account for production capacity, material availability, order priority and the sequence of operations. I connected the schedules to steel plate cutting estimates. Planners can compare how much demand each plan covers alongside its use of steel, then confirm the production dates they want to keep.
 
-Both versions found the same optimal objective value. Using the same solver and hardware, the time to prepare the model, run scheduling checks and return one plan fell from **13.455 to 5.155 seconds**, a **61.7% reduction** for this workload.
+## Generating a revised plan
 
-## Revising a schedule
-
-I also built an offline research prototype for flexible job-shop scheduling. It supports changes to orders and machine availability while keeping designated operations fixed. I implemented independent feasibility checks and a replay tool for tracking the effect of successive model revisions.
+I ruled out infeasible start dates before the solver ran. On **3,000 synthetic orders**, this cut the time to generate a plan by **61.7%** without changing the optimal objective value.
 
 [Data science and optimization agents](/projects/project-4)
