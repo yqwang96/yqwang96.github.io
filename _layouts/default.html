@@ -3,10 +3,15 @@ layout: compress
 ---
 {% include base_path %}
 <!doctype html>
-<html lang="{% if page.collection == "cnposts" %}zh-CN{% else %}{{ site.locale | slice: 0,2 }}{% endif %}" class="no-js">
+<html lang="{% if page.collection == "cnposts" or page.cv_lang == "zh" %}zh-CN{% else %}{{ site.locale | slice: 0,2 }}{% endif %}" class="no-js">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+    {% if page.cv_lang %}
+      <link rel="stylesheet" href="{{ base_path }}/assets/css/resume.css">
+      <link rel="alternate" hreflang="en" href="{{ site.url }}/cv/">
+      <link rel="alternate" hreflang="zh-CN" href="{{ site.url }}/cv/zh/">
+    {% endif %}
   </head>
   <body>
     <div class="site-shell">
@@ -18,7 +23,7 @@ layout: compress
         <nav class="site-nav" aria-label="Primary navigation">
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}{% assign domain = '' %}{% else %}{% assign domain = base_path %}{% endif %}
-            <a href="{{ domain }}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+            <a href="{{ domain }}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% elsif page.cv_lang and link.url == '/cv/' %} aria-current="page"{% endif %}>{{ link.title }}</a>
           {% endfor %}
         </nav>
       </header>
