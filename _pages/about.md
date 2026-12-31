@@ -2,7 +2,7 @@
 permalink: /
 layout: archive
 title: "Yinquan Wang / 王印权"
-excerpt: "Data scientist at China Unicom in Beijing. My projects include industrial time series software, district heating control, production scheduling and AI agents."
+excerpt: "Yinquan Wang, data scientist at China Unicom in Beijing. Projects in industrial forecasting, heating control, LLM inference, production scheduling and transportation."
 author_profile: true
 classes: wide
 redirect_from:
@@ -14,14 +14,17 @@ redirect_from:
   <div class="hero-copy">
     <p class="home-eyebrow">DATA SCIENTIST · BEIJING, CHINA</p>
     <h1>Yinquan Wang <span lang="zh-CN">王印权</span></h1>
-    <p class="home-lead">I’m a data scientist at China Unicom’s Beijing Artificial Intelligence Technology Center. I lead development of an industrial time series platform and build systems for district heating, production scheduling and data analysis.</p>
-    <p class="home-bio">I earned my Ph.D. in System Science at Beijing Jiaotong University in 2024. I use reinforcement learning and operations research to study vehicle dispatch and industrial optimization.</p>
+    <p class="home-lead">I’m a data scientist at China Unicom’s Beijing Artificial Intelligence Technology Center. I lead the team developing an industrial time series platform. My work also covers district heating control, production scheduling and large language model inference on Ascend hardware.</p>
+    <p class="home-bio">I earned my Ph.D. in System Science at Beijing Jiaotong University in 2024. I study vehicle dispatch in ride-sourcing markets and how AI agents handle industrial operations.</p>
     <div class="contact-list">
       <a href="mailto:{{ site.author.email }}">Email</a>
       <a href="https://github.com/{{ site.author.github }}">GitHub</a>
       <a href="{{ site.author.orcid }}">ORCID</a>
-      <a href="/cv/">CV</a>
-      <a href="/files/Yinquan-Wang-2026-12-zh.pdf" lang="zh-CN">中文简历</a>
+      <span class="cv-links">
+        <a href="/cv/">Web CV</a>
+        <a href="/files/Yinquan-Wang-2026-12-en.pdf">English CV (PDF)</a>
+        <a href="/files/Yinquan-Wang-2026-12-zh.pdf" lang="zh-CN">中文简历 (PDF)</a>
+      </span>
     </div>
   </div>
   <img class="home-portrait" src="/images/profile.png" width="720" height="720" alt="Yinquan Wang">

@@ -9,7 +9,7 @@ classes: wide
 <h2>Industry and research</h2>
 <div class="project-gallery">
   {% assign featured = site.projects | where_exp: "project", "project.featured" | sort: "featured" %}
-  {% assign other = site.projects | where_exp: "project", "project.featured == nil" | where_exp: "project", "project.personal == nil" | sort: "date" | reverse %}
+  {% assign other = site.projects | where_exp: "project", "project.featured == nil" | sort: "date" | reverse %}
   {% assign portfolio = featured | concat: other %}
   {% for project in portfolio %}
     <article class="project-entry">

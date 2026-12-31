@@ -5,7 +5,6 @@ type: "Industrial AI"
 permalink: /projects/digital-engineer/
 role: "Prototype designer and developer"
 date: 2026-12-30
-featured: 3
 excerpt: "I designed and built three desktop tools for process modelling, mathematical optimization and simulation. Engineers can pass fitted models and production schedules between them."
 ---
 

@@ -6,18 +6,21 @@ permalink: /projects/industrial-time-series/
 role: "R&D lead"
 date: 2026-12-07
 featured: 1
-excerpt: "I lead the platform’s architecture and delivery. My team integrates industrial data sources, time series forecasting, model deployment and AI tools for operations research."
+excerpt: "I lead the team building an industrial forecasting platform. I designed the workflow for training models, approving releases, switching versions and verifying rollbacks."
 ---
 
-I lead research and development for an industrial time series platform at China Unicom. I define the technical roadmap, coordinate development across modules and oversee integration and releases.
+I lead research and development for an industrial time series platform at China Unicom. I set the technical roadmap, coordinate development across the data, modelling and application teams, and oversee integration and releases.
 
-## Platform development
+## Forecasting and deployment
 
-- **Data and forecasting.** Connected industrial time series data sources to forecasting models and integrated model deployment and evaluation into the platform.
-- **Optimization agents.** Coordinated the integration of modelling tools, solver calls and multi-step tasks into the analysis workspace.
-- **Agent infrastructure.** Led work on tool interfaces, persistent memory and automated workflow evaluation.
-- **Operations.** Added model performance monitoring and agent usage statistics to help the team review inference speed and reliability.
+I connected industrial data sources to the training workflow and worked on how a trained model becomes a forecasting service. The team can review evaluation results, approve a deployment and choose when to route predictions to the new version.
 
-I also mentor an intern and a professional master’s student, covering technical design, implementation and project review.
+I tested the release process in a staging environment with two versions of a forecasting model. After switching versions and rolling back, I repeated the original prediction with the same input and verified that the earlier result returned.
 
-[Related work on data science and operations research agents](/projects/project-4)
+## Optimization and AI agents
+
+I led the integration of data analysis tools, mathematical modelling and solver calls into the same workspace. My team built tools for tracking multi-step tasks and evaluating agent workflows. I added monitoring for model performance, inference speed and tool usage.
+
+I also mentor an intern and a professional master’s student on problem formulation, implementation and project review.
+
+[Data science and optimization agents](/projects/project-4) · [LLM inference optimization](/projects/llm-inference/)

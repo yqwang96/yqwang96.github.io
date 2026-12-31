@@ -6,19 +6,19 @@ permalink: /projects/production-scheduling/
 role: "Optimization developer"
 date: 2026-12-19
 featured: 4
-excerpt: "I developed scheduling systems used in manufacturing plants, translated production rules into mathematical constraints and improved solver performance by pruning redundant choices."
+excerpt: "I developed production scheduling systems for manufacturing plants. On a benchmark of 3,000 synthetic orders, I cut runtime by 61.7% while preserving the optimal objective value."
 ---
 
-I worked on production planning and scheduling systems deployed across multiple manufacturing plants. My responsibilities included modelling operational constraints, developing optimization algorithms and evaluating solver performance.
+I worked on scheduling systems deployed across multiple manufacturing plants. I translated production rules into constraints for order selection, material availability, machine capacity and operation sequences. I also adapted the models to each plant’s production process.
 
-## Engineering contributions
+## Reducing scheduling time
 
-- Translated plant requirements into models for machine assignment, processing times and operation sequences.
-- Improved the scheduling model by removing redundant candidate assignments before solving. I benchmarked the revised model against the original on paired inputs and compared both solution quality and runtime.
-- Supported deployment across factories and adapted constraints to different production processes.
+I reworked the CP-SAT model so it considered only feasible production dates for each order. I moved calculations that depend solely on order and calendar data out of the solver. This reduced the number of constraints from 24,030 to 6,030 in a 30-day benchmark with 3,000 synthetic orders.
 
-## Research prototype
+Both versions found the same optimal objective value. Using the same solver and hardware, the time to prepare the model, run scheduling checks and return one plan fell from **13.455 to 5.155 seconds**, a **61.7% reduction** for this workload.
 
-I also developed an offline prototype for maintaining flexible job-shop scheduling models as requirements change. It supports order updates, machine availability and frozen operations. I implemented independent checks for candidate schedules and replay tools for multi-step model revisions.
+## Revising a schedule
+
+I also built an offline research prototype for flexible job-shop scheduling. It supports changes to orders and machine availability while keeping designated operations fixed. I implemented independent feasibility checks and a replay tool for tracking the effect of successive model revisions.
 
 [Data science and optimization agents](/projects/project-4)
