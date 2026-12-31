@@ -7,16 +7,18 @@ role: "Data scientist and developer"
 date: 2025-09-01
 featured: 2
 short_title: "District Heating & AI Assistant"
-excerpt: "I built forecasting models, pump and valve controls and an AI assistant for a platform monitoring 130+ heat-exchange stations. I also forecast heat loads 48 hours ahead for two boiler plants."
+excerpt: "In phase one, the utility reported 7% lower heat use, over 10% lower electricity use and 5% fewer resident complaints. I developed models for water temperature and pump speed."
 ---
 
-I built forecasting and control services for a district heating platform that monitors **130+ heat-exchange stations and 8,000+ data points**. My work covered the secondary network, from station pumps and building valves to room temperature feedback.
+After the first rollout, the district heating utility reported using **7% less heat** and **over 10% less electricity**. It also received **5% fewer complaints from residents**.
+
+I developed models to help operators match heat supply to demand and adjust circulation pump speeds. The platform monitors 130+ heat-exchange stations and 8,000+ data points. I used weather forecasts, indoor temperatures and records from similar operating conditions to predict supply water temperatures and pump speeds for individual heating loops.
 
 ## Station and building controls
 
-I developed controls that balance return temperatures across buildings and use indoor measurements to fine-tune valve positions. I coordinated pump adjustments with valve changes and built tools for collecting household valve readings, checking alarms and adjusting individual valves.
+I used return water temperatures to balance flows across buildings, then adjusted valve openings based on indoor temperatures. I coordinated pump speeds and valve positions to avoid running pumps unnecessarily fast while maintaining pressure and flow. I also built tools for monitoring household valves and investigating alarms.
 
-I deployed model predictive control on selected heating loops to adjust supply temperature and pump frequency throughout the day. I also developed rules for handling service interruptions and restarts. For each adjustment, I tracked the requested setting, the equipment reading after the command and subsequent changes in room temperature.
+I deployed model predictive control on selected loops to adjust water temperature and pump speed throughout the day. For cold spells and service interruptions, I developed rules to help operators decide when to preheat buildings, temporarily boost heat after a restart and return to normal operation.
 
 <div class="project-figure-grid">
   <figure>
